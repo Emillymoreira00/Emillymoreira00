@@ -46,6 +46,9 @@ Meu objetivo é conquistar uma oportunidade na área de TI, continuar desenvolve
 🔹 **Site Conexa Celular**  
 Projeto web desenvolvido com HTML, CSS e Java Script.
 
+🔹 **Site Finanças+**  
+Projeto web desenvolvido com HTML, CSS e Java Script.
+
 🔹 **Novos projetos em desenvolvimento**  
 Em breve, novos projetos estarão disponíveis por aqui! 💜
 
